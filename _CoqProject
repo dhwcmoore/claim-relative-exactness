@@ -1,6 +1,7 @@
 -Q rocq LiftDescent
 rocq/QVector.v
 rocq/QLinearMap.v
+rocq/QTruncatedCochainComplex.v
 rocq/QSubspace.v
 rocq/LinearInstance.v
 rocq/QSubspaceMap.v
