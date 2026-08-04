@@ -1,0 +1,19 @@
+claim-relative-exactness
+Copyright (C) 2026 dhwcmoore
+
+Licensed under the GNU Affero General Public License v3.0 or later.
+See the LICENSE file for the full licence text.
+
+This project begins from a source copy of:
+
+  lift-descent-exactness
+  https://github.com/dhwcmoore/lift-descent-exactness
+  source commit 2895ce50f0f9b3c85a348e4883efc0d911516fe8
+
+The inherited Rocq development supplies the finite rational lift-descent
+base. This project develops a distinct local-to-global programme concerning
+claim-relative exactness, state-gluing obstruction, canonical quotient
+claims, and finite constructive witnesses.
+
+The new project is intended to have a clean founding history. Source
+inheritance is recorded in docs/SOURCE_INHERITANCE.md.
