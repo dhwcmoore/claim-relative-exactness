@@ -9,7 +9,7 @@ $(COQMAKEFILE): _CoqProject
 	coq_makefile -f _CoqProject -o $(COQMAKEFILE)
 
 clean:
-	-$(MAKE) -f $(COQMAKEFILE) clean
+	find rocq -type f \( -name '*.vo' -o -name '*.vok' -o -name '*.vos' -o -name '*.glob' -o -name '.*.aux' -o -name '.*.d' \) -delete
 	rm -f $(COQMAKEFILE) $(COQMAKEFILE).conf
 
 coqchk: all
