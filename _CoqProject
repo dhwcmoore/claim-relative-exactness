@@ -22,6 +22,7 @@ rocq/QImagePreimage.v
 rocq/QDescentFactorisation.v
 rocq/QLinearFunctional.v
 rocq/QCochainCohomology.v
+rocq/QCochainMap.v
 rocq/QSeparatorWitness.v
 rocq/QKernelProjection.v
 rocq/QKernelSpanning.v
